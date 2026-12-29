@@ -52,7 +52,7 @@ Single-file utility library at `src/index.ts` with functional exports:
 
 **Build Output:**
 - ES module: `dist/index.es.js`
-- CommonJS: `dist/index.cjs.js`
+- CommonJS: `dist/index.cjs`
 - UMD: `dist/index.umd.js`
 - Types: `dist/index.d.ts`
 
