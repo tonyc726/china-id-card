@@ -14,7 +14,8 @@ export default defineConfig({
       entry: path.resolve(__dirname, 'src/index.ts'),
       name: 'chinaIdCard',
       formats: ['es', 'cjs', 'umd'],
-      fileName: (format) => `index.${format}.js`,
+      fileName: (format) =>
+        format === 'cjs' ? 'index.cjs' : `index.${format}.js`,
     },
     emptyOutDir: true,
   },
