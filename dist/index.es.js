@@ -1,4 +1,4 @@
-//#region src/index.ts
+// src/index.ts
 var e = [
 	"1",
 	"0",
@@ -121,5 +121,4 @@ var e = [
 		eighteenDigit: r ? v : t
 	};
 };
-//#endregion
 export { n as PROVINCE_MAP, i as checkBaseFormat, a as checkProvince, o as getCheckCode, l as isValid, c as mask, d as parse, s as toEighteen };

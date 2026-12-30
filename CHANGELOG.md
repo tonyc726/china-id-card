@@ -1,3 +1,10 @@
+## [2.3.5](https://github.com/tonyc726/china-id-card/compare/v2.3.4...v2.3.5) (2026-12-30)
+
+
+### Bug Fixes
+
+* emit the CommonJS build as index.cjs ([8ab2754](https://github.com/tonyc726/china-id-card/commit/8ab27549514bb159186dede925852394c0b9089c))
+
 ## [2.3.4](https://github.com/tonyc726/china-id-card/compare/v2.3.3...v2.3.4) (2026-10-13)
 
 
