@@ -1,12 +1,20 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import { defineConfig } from 'vite';
 import dts from 'vite-plugin-dts';
-import path from 'path';
 
 export default defineConfig({
   plugins: [
     dts({
       insertTypesEntry: true,
       tsconfigPath: './tsconfig.json',
+      afterBuild() {
+        const dtsPath = path.resolve(__dirname, 'dist/index.d.ts');
+        const dctsPath = path.resolve(__dirname, 'dist/index.d.cts');
+        if (fs.existsSync(dtsPath)) {
+          fs.copyFileSync(dtsPath, dctsPath);
+        }
+      },
     }),
   ],
   build: {
