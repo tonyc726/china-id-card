@@ -1,3 +1,10 @@
+## [2.3.6](https://github.com/tonyc726/china-id-card/compare/v2.3.5...v2.3.6) (2026-12-30)
+
+
+### Bug Fixes
+
+* emit CommonJS type declarations as index.d.cts ([7c746c7](https://github.com/tonyc726/china-id-card/commit/7c746c7ab14c58958048afd043e31c2a64842d6f))
+
 ## [2.3.5](https://github.com/tonyc726/china-id-card/compare/v2.3.4...v2.3.5) (2026-12-30)
 
 
